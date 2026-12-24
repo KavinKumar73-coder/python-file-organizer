@@ -27,7 +27,11 @@ A simple Python project that automatically organizes files into folders based on
 | .mp4 | Videos |
 
 
-(NOTE : 👉 Any extension As User defined ,As changes Made in code )
+## ⚙️ Customization
+
+You can extend the organizer to support additional file extensions by modifying the file-type handling in `organizer.py`.
+
+You can also customize the destination folder names according to your requirements.
 
 ## 📸 Example
 
